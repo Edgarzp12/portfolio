@@ -352,6 +352,31 @@
       gap: 1.5rem;
     }
 
+    .proj-section-header {
+      grid-column: 1 / -1;
+      display: flex;
+      align-items: baseline;
+      gap: 0.75rem;
+      padding-top: 2.5rem;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid rgba(124,58,237,0.2);
+      margin-bottom: 0.25rem;
+    }
+    .proj-section-header:first-child { padding-top: 0; }
+
+    .proj-section-name {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .proj-section-sub {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
     .project-card {
       background: var(--card);
       border: 1px solid rgba(6,182,212,0.12);
@@ -379,6 +404,14 @@
 
     .project-icon { font-size: 2rem; margin-bottom: 0.75rem; }
     .project-card h3 { font-size: 1rem; font-weight: 700; margin-bottom: 0.5rem; }
+
+    .project-title-link {
+      color: var(--text);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .project-card:hover .project-title-link { color: var(--accent2); }
+
     .project-card > p { color: var(--muted); font-size: 0.85rem; flex: 1; }
 
     .project-tech {
@@ -422,10 +455,7 @@
       background: rgba(6,182,212,0.08);
     }
 
-    .projects-github-cta {
-      text-align: center;
-      margin-top: 2.5rem;
-    }
+    .projects-github-cta { text-align: center; margin-top: 2.5rem; }
     .btn-github {
       display: inline-flex;
       align-items: center;
@@ -527,27 +557,13 @@
       transition: all 0.2s;
       flex-shrink: 0;
     }
-    .cert-link:hover {
-      color: var(--accent2);
-      border-color: rgba(6,182,212,0.4);
-    }
+    .cert-link:hover { color: var(--accent2); border-color: rgba(6,182,212,0.4); }
 
     /* CONTACT */
-    .contact-wrap {
-      max-width: 680px;
-      margin: 0 auto;
-      text-align: center;
-    }
-
+    .contact-wrap { max-width: 680px; margin: 0 auto; text-align: center; }
     .contact-wrap > p { color: var(--muted); margin-bottom: 2.5rem; }
 
-    .contact-form {
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-      text-align: left;
-    }
-
+    .contact-form { display: flex; flex-direction: column; gap: 1rem; text-align: left; }
     .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 
     input, textarea {
@@ -561,7 +577,6 @@
       transition: border-color 0.3s;
       width: 100%;
     }
-
     input:focus, textarea:focus { outline: none; border-color: var(--accent); }
     textarea { resize: vertical; min-height: 120px; }
 
@@ -584,7 +599,6 @@
     }
     .contact-link:hover { color: var(--accent2); }
 
-    /* FOOTER */
     footer {
       text-align: center;
       padding: 2rem;
@@ -593,7 +607,6 @@
       border-top: 1px solid rgba(255,255,255,0.05);
     }
 
-    /* ANIMATIONS */
     .fade-in {
       opacity: 0;
       transform: translateY(22px);
@@ -611,7 +624,6 @@
 </head>
 <body>
 
-  <!-- NAV -->
   <nav>
     <span class="nav-logo">Edgar Zeledón P.</span>
     <div class="nav-right">
@@ -626,31 +638,24 @@
     </div>
   </nav>
 
-  <!-- HERO -->
   <section id="hero">
     <div>
       <div class="hero-badge" data-i18n="hero_badge">📍 Costa Rica · Available for Remote Roles</div>
       <h1><span class="gradient-text">Edgar Zeledón Pérez</span></h1>
       <p class="hero-title2">Data Scientist · Economist</p>
-      <p class="hero-sub" data-i18n="hero_sub">
-        I turn complex, large-scale datasets into clear business decisions. Specialized in fiscal analysis, automation, and applied machine learning.
-      </p>
+      <p class="hero-sub" data-i18n="hero_sub">I turn complex, large-scale datasets into clear business decisions. Specialized in fiscal analysis, automation, and applied machine learning.</p>
       <div class="hero-cta">
         <a href="#experience" class="btn btn-primary" data-i18n="hero_cta1">View Experience</a>
         <a href="#contact" class="btn btn-outline" data-i18n="hero_cta2">Contact Me</a>
       </div>
       <div class="hero-chips">
-        <span class="chip">Python</span>
-        <span class="chip">SQL</span>
-        <span class="chip">Machine Learning</span>
-        <span class="chip">Power BI</span>
-        <span class="chip">Databricks</span>
-        <span class="chip">PySpark</span>
+        <span class="chip">Python</span><span class="chip">SQL</span>
+        <span class="chip">Machine Learning</span><span class="chip">Power BI</span>
+        <span class="chip">Databricks</span><span class="chip">PySpark</span>
       </div>
     </div>
   </section>
 
-  <!-- ABOUT -->
   <section id="about">
     <div class="section-inner">
       <div class="fade-in">
@@ -666,28 +671,15 @@
           <a href="mailto:edgarzp16@gmail.com" class="btn btn-primary" style="margin-top:1.25rem;">edgarzp16@gmail.com</a>
         </div>
         <div class="about-stats">
-          <div class="stat-card">
-            <div class="stat-num">3+</div>
-            <div class="stat-label" data-i18n="stat1">Years of Experience</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-num">M+</div>
-            <div class="stat-label" data-i18n="stat2">Records processed across national tax databases</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-num">25%</div>
-            <div class="stat-label" data-i18n="stat3">Workload reduction through automation</div>
-          </div>
-          <div class="stat-card">
-            <div class="stat-num">2×</div>
-            <div class="stat-label" data-i18n="stat4">National Chess Champion</div>
-          </div>
+          <div class="stat-card"><div class="stat-num">3+</div><div class="stat-label" data-i18n="stat1">Years of Experience</div></div>
+          <div class="stat-card"><div class="stat-num">M+</div><div class="stat-label" data-i18n="stat2">Records processed across national tax databases</div></div>
+          <div class="stat-card"><div class="stat-num">25%</div><div class="stat-label" data-i18n="stat3">Workload reduction through automation</div></div>
+          <div class="stat-card"><div class="stat-num">2×</div><div class="stat-label" data-i18n="stat4">National Chess Champion</div></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- EXPERIENCE -->
   <section id="experience">
     <div class="section-inner">
       <div class="fade-in">
@@ -696,7 +688,6 @@
         <div class="divider"></div>
       </div>
       <div class="timeline fade-in">
-
         <div class="exp-card">
           <div class="exp-header">
             <div>
@@ -708,17 +699,15 @@
           <ul class="exp-bullets" id="exp1-bullets">
             <li>Identified a fiscal evasion pattern affecting ~60,934 taxpayers (13% of all income tax filers), with ₡7.3 trillion in gross income reported and ₡0 in taxes paid — surfaced by cross-referencing national tax and revenue databases at scale.</li>
             <li>Conducted a customs corruption audit, engineering Python & SQL pipelines across large, fragmented government datasets and presenting complex findings to non-technical senior leadership.</li>
-            <li>Built end-to-end ETL pipelines in Python and SQL to clean, join, and analyze records from multiple disparate public-sector data sources.</li>
+            <li>Participated in the forecasting and approval of Costa Rica's 2025 public income budget, applying statistical methods to project tax collection across multiple revenue streams.</li>
           </ul>
           <div class="exp-tags">
             <span class="exp-tag" data-i18n="etag1">Data Analyst</span>
-            <span class="exp-tag">Python</span>
-            <span class="exp-tag">SQL</span>
+            <span class="exp-tag">Python</span><span class="exp-tag">SQL</span>
             <span class="exp-tag" data-i18n="etag2">Fiscal Audit</span>
             <span class="exp-tag" data-i18n="etag3">Government</span>
           </div>
         </div>
-
         <div class="exp-card">
           <div class="exp-header">
             <div>
@@ -729,8 +718,8 @@
           </div>
           <ul class="exp-bullets" id="exp2-bullets">
             <li>Automated core operational workflows through scripting and process redesign, cutting weekly administrative workload by 25% (from 4 to 3 days/week).</li>
-            <li>The Federation received recognition from ICODER as the best sports federation in Costa Rica in 2025, reflecting measurable improvements in operational efficiency and transparency.</li>
-            <li>ICODER requested advisory support to replicate the operational improvements across other national sports federations.</li>
+            <li>Built an automated budget cleaning pipeline that eliminated manual errors and reduced processing time significantly.</li>
+            <li>The Federation received recognition from ICODER as the best sports federation in Costa Rica in 2025, reflecting measurable improvements in efficiency and transparency.</li>
           </ul>
           <div class="exp-tags">
             <span class="exp-tag" data-i18n="tag_automation">Automation</span>
@@ -738,12 +727,10 @@
             <span class="exp-tag" data-i18n="tag_icoder">ICODER Recognition 2025</span>
           </div>
         </div>
-
       </div>
     </div>
   </section>
 
-  <!-- SKILLS -->
   <section id="skills">
     <div class="section-inner">
       <div class="fade-in">
@@ -752,165 +739,111 @@
         <div class="divider"></div>
       </div>
       <div class="skills-categories fade-in">
-        <div class="skill-group">
-          <h3 data-i18n="sk1">Languages & Analysis</h3>
-          <div class="skill-pills">
-            <span class="pill">Python</span>
-            <span class="pill">SQL</span>
-            <span class="pill">R</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h3 data-i18n="sk2">Big Data & Cloud</h3>
-          <div class="skill-pills">
-            <span class="pill">Databricks</span>
-            <span class="pill">PySpark</span>
-            <span class="pill">Spark SQL</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h3 data-i18n="sk3">Visualization & BI</h3>
-          <div class="skill-pills">
-            <span class="pill">Power BI</span>
-            <span class="pill">Looker</span>
-            <span class="pill">Excel</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h3 data-i18n="sk4">Machine Learning</h3>
-          <div class="skill-pills">
-            <span class="pill" data-i18n="ml1">Price Prediction</span>
-            <span class="pill" data-i18n="ml2">Churn Prediction</span>
-            <span class="pill" data-i18n="ml3">Sentiment Analysis</span>
-            <span class="pill" data-i18n="ml4">Anomaly Detection</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h3 data-i18n="sk5">Tools</h3>
-          <div class="skill-pills">
-            <span class="pill">KNIME</span>
-            <span class="pill">Git</span>
-            <span class="pill">Jupyter</span>
-          </div>
-        </div>
-        <div class="skill-group">
-          <h3 data-i18n="sk6">Domain</h3>
-          <div class="skill-pills">
-            <span class="pill" data-i18n="d1">Fiscal Analysis</span>
-            <span class="pill" data-i18n="d2">Auditing</span>
-            <span class="pill" data-i18n="d3">Economics</span>
-            <span class="pill" data-i18n="d4">Automation</span>
-          </div>
-        </div>
+        <div class="skill-group"><h3 data-i18n="sk1">Languages & Analysis</h3><div class="skill-pills"><span class="pill">Python</span><span class="pill">SQL</span><span class="pill">R</span></div></div>
+        <div class="skill-group"><h3 data-i18n="sk2">Big Data & Cloud</h3><div class="skill-pills"><span class="pill">Databricks</span><span class="pill">PySpark</span><span class="pill">Spark SQL</span></div></div>
+        <div class="skill-group"><h3 data-i18n="sk3">Visualization & BI</h3><div class="skill-pills"><span class="pill">Power BI</span><span class="pill">Looker</span><span class="pill">Excel</span></div></div>
+        <div class="skill-group"><h3 data-i18n="sk4">Machine Learning</h3><div class="skill-pills"><span class="pill" data-i18n="ml1">Price Prediction</span><span class="pill" data-i18n="ml2">Churn Prediction</span><span class="pill" data-i18n="ml3">Sentiment Analysis</span><span class="pill" data-i18n="ml4">Anomaly Detection</span></div></div>
+        <div class="skill-group"><h3 data-i18n="sk5">Tools</h3><div class="skill-pills"><span class="pill">KNIME</span><span class="pill">Git</span><span class="pill">Jupyter</span></div></div>
+        <div class="skill-group"><h3 data-i18n="sk6">Domain</h3><div class="skill-pills"><span class="pill" data-i18n="d1">Fiscal Analysis</span><span class="pill" data-i18n="d2">Auditing</span><span class="pill" data-i18n="d3">Economics</span><span class="pill" data-i18n="d4">Automation</span></div></div>
       </div>
     </div>
   </section>
 
-  <!-- PROJECTS -->
   <section id="projects">
     <div class="section-inner">
       <div class="fade-in">
         <p class="section-label" data-i18n="proj_label">Projects</p>
-        <h2 data-i18n="proj_title">Machine Learning & Analysis</h2>
+        <h2 data-i18n="proj_title">Selected Work</h2>
         <div class="divider"></div>
       </div>
       <div class="projects-grid fade-in">
 
-        <!-- ML PROJECTS (no public repo yet) -->
-        <div class="project-card">
-          <div class="project-icon">💰</div>
-          <h3 data-i18n="p1_title">Price Prediction</h3>
-          <p data-i18n="p1_desc">Regression model for asset/commodity price prediction. Feature engineering, cross-validation, and hyperparameter tuning on large historical datasets.</p>
-          <div class="project-tech">
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">Scikit-learn</span>
-            <span class="tech-tag">Regression</span>
-          </div>
+        <!-- CGR -->
+        <div class="proj-section-header">
+          <span class="proj-section-name" data-i18n="sec_cgr">CGR Projects</span>
+          <span class="proj-section-sub" data-i18n="sec_cgr_sub">Contraloría General de la República</span>
         </div>
 
-        <div class="project-card">
-          <div class="project-icon">📉</div>
-          <h3 data-i18n="p2_title">Churn Prediction</h3>
-          <p data-i18n="p2_desc">Classification model predicting customer churn. Full pipeline from ingestion through feature engineering to deployment, trained on large customer datasets.</p>
-          <div class="project-tech">
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">XGBoost</span>
-            <span class="tech-tag">Classification</span>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-icon">💬</div>
-          <h3 data-i18n="p3_title">Sentiment Analysis</h3>
-          <p data-i18n="p3_desc">NLP pipeline for classifying opinions and detecting trends in Spanish-language text at scale.</p>
-          <div class="project-tech">
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">NLP</span>
-            <span class="tech-tag">NLTK</span>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-icon">🔍</div>
-          <h3 data-i18n="p4_title">Anomaly Detection</h3>
-          <p data-i18n="p4_desc">Outlier detection system on large-scale financial data to flag irregular patterns — directly inspired by real-world fiscal audit work at CGR.</p>
-          <div class="project-tech">
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">Isolation Forest</span>
-            <span class="tech-tag">SQL</span>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-icon">📊</div>
-          <h3 data-i18n="p5_title">Financial Analysis</h3>
-          <p data-i18n="p5_desc">Exploratory analysis and modeling of financial data including time series forecasting and projections across multi-year datasets.</p>
-          <div class="project-tech">
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">Pandas</span>
-            <span class="tech-tag">Power BI</span>
-          </div>
-        </div>
-
-        <!-- CGR AUDIT PROJECTS (linked to official reports) -->
         <div class="project-card">
           <div class="project-icon">🏛️</div>
-          <h3 data-i18n="p6_title">Electronic Receipts System Audit (CGR)</h3>
-          <p data-i18n="p6_desc">Analyzed the efficacy of Costa Rica's electronic receipts system. Identified ~60,934 taxpayers (13% of filers) reporting ₡7.3 trillion in income with ₡0 taxes paid — published as an official CGR report.</p>
-          <div class="project-tech">
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">SQL</span>
-            <span class="tech-tag" data-i18n="ft_fiscal">Fiscal Analysis</span>
-          </div>
-          <div class="project-footer">
-            <a href="https://cgrfiles.cgr.go.cr/publico/docs_cgr/2023/SIGYD_D/SIGYD_D_2023017606.pdf"
-               target="_blank" class="report-link" data-i18n="view_report">
-              📄 View Report
-            </a>
-          </div>
+          <h3><a href="https://cgrfiles.cgr.go.cr/publico/docs_cgr/2023/SIGYD_D/SIGYD_D_2023017606.pdf" target="_blank" rel="noopener noreferrer" class="project-title-link" data-i18n="p_cgr1_title">Electronic Receipts System Audit</a></h3>
+          <p data-i18n="p_cgr1_desc">Analyzed the efficacy of Costa Rica's electronic receipts system. Identified ~60,934 taxpayers (13% of filers) reporting ₡7.3 trillion in income with ₡0 taxes paid — published as an official CGR report.</p>
+          <div class="project-tech"><span class="tech-tag">Python</span><span class="tech-tag">SQL</span><span class="tech-tag" data-i18n="ft_fiscal">Fiscal Analysis</span></div>
+          <div class="project-footer"><a href="https://cgrfiles.cgr.go.cr/publico/docs_cgr/2023/SIGYD_D/SIGYD_D_2023017606.pdf" target="_blank" rel="noopener noreferrer" class="report-link" data-i18n="view_report">📄 View Report</a></div>
         </div>
 
         <div class="project-card">
           <div class="project-icon">🚢</div>
-          <h3 data-i18n="p7_title">Customs Corruption Audit (CGR)</h3>
-          <p data-i18n="p7_desc">Investigated corruption prevention mechanisms in Costa Rica's customs service. Built data pipelines to process fragmented government datasets and synthesized findings for senior leadership — published as an official CGR report.</p>
-          <div class="project-tech">
-            <span class="tech-tag">Python</span>
-            <span class="tech-tag">SQL</span>
-            <span class="tech-tag" data-i18n="ft_audit">Audit</span>
-          </div>
-          <div class="project-footer">
-            <a href="https://cgrfiles.cgr.go.cr/publico/docs_cgr/2024/SIGYD_D/SIGYD_D_2024024819.pdf"
-               target="_blank" class="report-link" data-i18n="view_report">
-              📄 View Report
-            </a>
-          </div>
+          <h3><a href="https://cgrfiles.cgr.go.cr/publico/docs_cgr/2024/SIGYD_D/SIGYD_D_2024024819.pdf" target="_blank" rel="noopener noreferrer" class="project-title-link" data-i18n="p_cgr2_title">Customs Corruption Audit</a></h3>
+          <p data-i18n="p_cgr2_desc">Investigated corruption prevention mechanisms in Costa Rica's customs service. Built data pipelines to process fragmented government datasets and synthesized findings for senior leadership — published as an official CGR report.</p>
+          <div class="project-tech"><span class="tech-tag">Python</span><span class="tech-tag">SQL</span><span class="tech-tag" data-i18n="ft_audit">Audit</span></div>
+          <div class="project-footer"><a href="https://cgrfiles.cgr.go.cr/publico/docs_cgr/2024/SIGYD_D/SIGYD_D_2024024819.pdf" target="_blank" rel="noopener noreferrer" class="report-link" data-i18n="view_report">📄 View Report</a></div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">📈</div>
+          <h3 data-i18n="p_cgr3_title">2025 Public Income Budget — Forecasting & Approval</h3>
+          <p data-i18n="p_cgr3_desc">Participated in the forecasting and approval of Costa Rica's 2025 public income budget, applying statistical methods to project tax collection across multiple revenue streams (VAT, income tax, customs duties, and others).</p>
+          <div class="project-tech"><span class="tech-tag">Python</span><span class="tech-tag" data-i18n="ft_stats">Statistics</span><span class="tech-tag" data-i18n="ft_fiscal2">Fiscal Policy</span></div>
+        </div>
+
+        <!-- FCA -->
+        <div class="proj-section-header">
+          <span class="proj-section-name" data-i18n="sec_fca">FCA Projects</span>
+          <span class="proj-section-sub" data-i18n="sec_fca_sub">Federación Costarricense de Ajedrez</span>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">♟️</div>
+          <h3><a href="https://github.com/Edgarzp12/federated-budget-validator" target="_blank" rel="noopener noreferrer" class="project-title-link" data-i18n="p_fca1_title">Operational Budget Cleaning Automation</a></h3>
+          <p data-i18n="p_fca1_desc">Built an automated pipeline to clean, validate, and structure the Federation's operational budget data — eliminating manual errors, standardizing formats, and reducing processing time significantly.</p>
+          <div class="project-tech"><span class="tech-tag">Python</span><span class="tech-tag" data-i18n="ft_automation">Automation</span><span class="tech-tag" data-i18n="ft_cleaning">Data Cleaning</span></div>
+        </div>
+
+        <!-- Personal -->
+        <div class="proj-section-header">
+          <span class="proj-section-name" data-i18n="sec_personal">Personal Projects</span>
+          <span class="proj-section-sub" data-i18n="sec_personal_sub">Machine Learning & Data Analysis</span>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">💰</div>
+          <h3><a href="https://github.com/Edgarzp12/housing-price-prediction-ml" target="_blank" rel="noopener noreferrer" class="project-title-link" data-i18n="p1_title">Price Prediction</a></h3>
+          <p data-i18n="p1_desc">Regression model for asset/commodity price prediction. Feature engineering, cross-validation, and hyperparameter tuning on large historical datasets.</p>
+          <div class="project-tech"><span class="tech-tag">Python</span><span class="tech-tag">Scikit-learn</span><span class="tech-tag">Regression</span></div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">📉</div>
+          <h3><a href="https://github.com/Edgarzp12/telco-churn-prediction" target="_blank" rel="noopener noreferrer" class="project-title-link" data-i18n="p2_title">Churn Prediction</a></h3>
+          <p data-i18n="p2_desc">Classification model predicting customer churn. Full pipeline from ingestion through feature engineering to deployment, trained on large customer datasets.</p>
+          <div class="project-tech"><span class="tech-tag">Python</span><span class="tech-tag">XGBoost</span><span class="tech-tag">Classification</span></div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">💬</div>
+          <h3><a href="https://github.com/Edgarzp12/realtime-sentiment-pipeline" target="_blank" rel="noopener noreferrer" class="project-title-link" data-i18n="p3_title">Sentiment Analysis</a></h3>
+          <p data-i18n="p3_desc">NLP pipeline for classifying opinions and detecting trends in Spanish-language text at scale.</p>
+          <div class="project-tech"><span class="tech-tag">Python</span><span class="tech-tag">NLP</span><span class="tech-tag">NLTK</span></div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">🔍</div>
+          <h3><a href="https://github.com/Edgarzp12/Network-Intrusion-Anomaly---Working-Project" target="_blank" rel="noopener noreferrer" class="project-title-link" data-i18n="p4_title">Anomaly Detection</a></h3>
+          <p data-i18n="p4_desc">Outlier detection system on large-scale financial data to flag irregular patterns — directly inspired by real-world fiscal audit work at CGR.</p>
+          <div class="project-tech"><span class="tech-tag">Python</span><span class="tech-tag">Isolation Forest</span><span class="tech-tag">SQL</span></div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-icon">📊</div>
+          <h3><a href="https://github.com/Edgarzp12" target="_blank" rel="noopener noreferrer" class="project-title-link" data-i18n="p5_title">Financial Analysis</a></h3>
+          <p data-i18n="p5_desc">Exploratory analysis and modeling of financial data including time series forecasting and projections across multi-year datasets.</p>
+          <div class="project-tech"><span class="tech-tag">Python</span><span class="tech-tag">Pandas</span><span class="tech-tag">Power BI</span></div>
         </div>
 
       </div>
-
       <div class="projects-github-cta fade-in">
-        <a href="https://github.com/Edgarzp16" target="_blank" class="btn-github">
+        <a href="https://github.com/Edgarzp12" target="_blank" rel="noopener noreferrer" class="btn-github">
           <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
           <span data-i18n="github_cta">View GitHub Profile</span>
         </a>
@@ -918,7 +851,6 @@
     </div>
   </section>
 
-  <!-- EDUCATION + LANGUAGES + CERTS + RECOGNITIONS + VOLUNTEERING -->
   <section id="more">
     <div class="section-inner">
       <div class="fade-in">
@@ -939,56 +871,20 @@
 
         <div class="info-block">
           <h3 data-i18n="lang_label">🌐 Languages</h3>
-          <div class="lang-item">
-            <span class="lang-name" data-i18n="lang_es">Spanish</span>
-            <span class="lang-level" data-i18n="lang_native">Native</span>
-          </div>
-          <div class="lang-item">
-            <span class="lang-name" data-i18n="lang_en">English</span>
-            <span class="lang-level" data-i18n="lang_adv">Advanced</span>
-          </div>
+          <div class="lang-item"><span class="lang-name" data-i18n="lang_es">Spanish</span><span class="lang-level" data-i18n="lang_native">Native</span></div>
+          <div class="lang-item"><span class="lang-name" data-i18n="lang_en">English</span><span class="lang-level" data-i18n="lang_adv">Advanced</span></div>
         </div>
 
         <div class="info-block" style="grid-column: 1 / -1;">
           <h3 data-i18n="cert_label">📜 Certifications</h3>
-
-          <div class="cert-item">
-            <div class="cert-body">
-              <div class="cert-name" data-i18n="cert1_name">Big Data, Machine Learning & AI</div>
-              <div class="cert-issuer">Cenfotec University</div>
-            </div>
-            <a href="Big data, ML y AI Cenfotec.pdf" target="_blank" class="cert-link" data-i18n="cert_view">View</a>
-          </div>
-
-          <div class="cert-item">
-            <div class="cert-body">
-              <div class="cert-name" data-i18n="cert2_name">Business Analytics</div>
-              <div class="cert-issuer" data-i18n="cert2_issuer">Business Analytics Certification</div>
-            </div>
-            <a href="Business Analytics.pdf" target="_blank" class="cert-link" data-i18n="cert_view">View</a>
-          </div>
-
-          <div class="cert-item">
-            <div class="cert-body">
-              <div class="cert-name" data-i18n="cert3_name">Data Science</div>
-              <div class="cert-issuer">Udemy</div>
-            </div>
-            <a href="Data Science Udemy.pdf" target="_blank" class="cert-link" data-i18n="cert_view">View</a>
-          </div>
-
-          <div class="cert-item">
-            <div class="cert-body">
-              <div class="cert-name" data-i18n="cert4_name">SQL for Data Analysis</div>
-              <div class="cert-issuer">Udemy</div>
-            </div>
-            <a href="SQL Udemy.pdf" target="_blank" class="cert-link" data-i18n="cert_view">View</a>
-          </div>
-
+          <div class="cert-item"><div class="cert-body"><div class="cert-name" data-i18n="cert1_name">Big Data, Machine Learning & AI</div><div class="cert-issuer">Cenfotec University</div></div><a href="Big data, ML y AI Cenfotec.pdf" target="_blank" rel="noopener noreferrer" class="cert-link" data-i18n="cert_view">View</a></div>
+          <div class="cert-item"><div class="cert-body"><div class="cert-name" data-i18n="cert2_name">Business Analytics</div><div class="cert-issuer" data-i18n="cert2_issuer">Business Analytics Certification</div></div><a href="Business Analytics.pdf" target="_blank" rel="noopener noreferrer" class="cert-link" data-i18n="cert_view">View</a></div>
+          <div class="cert-item"><div class="cert-body"><div class="cert-name" data-i18n="cert3_name">Data Science</div><div class="cert-issuer">Udemy</div></div><a href="Data Science Udemy.pdf" target="_blank" rel="noopener noreferrer" class="cert-link" data-i18n="cert_view">View</a></div>
+          <div class="cert-item"><div class="cert-body"><div class="cert-name" data-i18n="cert4_name">SQL for Data Analysis</div><div class="cert-issuer">Udemy</div></div><a href="SQL Udemy.pdf" target="_blank" rel="noopener noreferrer" class="cert-link" data-i18n="cert_view">View</a></div>
         </div>
 
         <div class="info-block" style="grid-column: 1 / -1;">
           <h3 data-i18n="rec_label">🏆 Recognitions & Achievements</h3>
-
           <div class="recognition-item">
             <div class="recognition-icon">♟️</div>
             <div class="recognition-body">
@@ -997,7 +893,6 @@
               <div class="recognition-desc" data-i18n="rec1_desc">Two-time national champion, combining strategic thinking and competitive discipline — skills that directly shape how I approach complex data problems.</div>
             </div>
           </div>
-
           <div class="recognition-item">
             <div class="recognition-icon">🥇</div>
             <div class="recognition-body">
@@ -1006,7 +901,6 @@
               <div class="recognition-desc" data-i18n="rec2_desc">The Costa Rican Chess Federation received this recognition for outstanding operational efficiency and transparency — improvements I drove through automation and data-based management.</div>
             </div>
           </div>
-
         </div>
 
         <div class="info-block" style="grid-column: 1 / -1;">
@@ -1022,7 +916,6 @@
     </div>
   </section>
 
-  <!-- CONTACT -->
   <section id="contact">
     <div class="section-inner">
       <div class="contact-wrap">
@@ -1044,8 +937,8 @@
         </form>
         <div class="contact-links fade-in">
           <a href="mailto:edgarzp16@gmail.com" class="contact-link">📧 edgarzp16@gmail.com</a>
-          <a href="https://linkedin.com" class="contact-link" target="_blank">💼 LinkedIn</a>
-          <a href="https://github.com/Edgarzp16" class="contact-link" target="_blank">🐙 GitHub</a>
+          <a href="https://www.linkedin.com/in/edgar-zeledon-22581819a/" class="contact-link" target="_blank" rel="noopener noreferrer">💼 LinkedIn</a>
+          <a href="https://github.com/Edgarzp12" class="contact-link" target="_blank" rel="noopener noreferrer">🐙 GitHub</a>
         </div>
       </div>
     </div>
@@ -1056,286 +949,158 @@
   </footer>
 
   <script>
-    /* ── INTERSECTION OBSERVER ── */
     const observer = new IntersectionObserver(entries => {
       entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
     }, { threshold: 0.1 });
     document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
 
-    /* ── CONTACT FORM ── */
     function handleSubmit(e) {
       e.preventDefault();
       const btn = e.target.querySelector('button');
-      const msg = lang === 'es' ? '✓ ¡Mensaje enviado!' : '✓ Message sent!';
-      btn.textContent = msg;
+      btn.textContent = lang === 'es' ? '✓ ¡Mensaje enviado!' : '✓ Message sent!';
       btn.style.background = 'linear-gradient(135deg, #059669, #0891b2)';
-      setTimeout(() => {
-        btn.textContent = translations[lang]['contact_send'];
-        btn.style.background = '';
-        e.target.reset();
-      }, 3000);
+      setTimeout(() => { btn.textContent = translations[lang]['contact_send']; btn.style.background = ''; e.target.reset(); }, 3000);
     }
 
-    /* ── LANGUAGE TOGGLE ── */
     let lang = 'en';
 
     const translations = {
       en: {
-        nav_about: 'About',
-        nav_experience: 'Experience',
-        nav_skills: 'Skills',
-        nav_projects: 'Projects',
-        nav_contact: 'Contact',
-        hero_badge: '📍 Costa Rica · Available for Remote Roles',
-        hero_sub: 'I turn complex, large-scale datasets into clear business decisions. Specialized in fiscal analysis, automation, and applied machine learning.',
-        hero_cta1: 'View Experience',
-        hero_cta2: 'Contact Me',
-        about_label: 'About Me',
-        about_title: 'Economist with a data-first mindset',
-        about_text: `<p>I'm an economist specialized in data science with 3+ years of professional experience in the public sector and non-profit organizations in Costa Rica.</p>
-          <p>At the Comptroller General of the Republic (CGR), I built pipelines to process large-scale national tax records, uncovering fiscal evasion patterns that spanned the entire country. I also led the digital transformation of the Costa Rican Chess Federation.</p>
-          <p>I'm open to international and remote opportunities as a Data Scientist or Data Analyst — I thrive on solving complex problems with real data at scale.</p>
-          <a href="mailto:edgarzp16@gmail.com" class="btn btn-primary" style="margin-top:1.25rem;">edgarzp16@gmail.com</a>`,
-        stat1: 'Years of Experience',
-        stat2: 'Records processed across national tax databases',
-        stat3: 'Workload reduction through automation',
-        stat4: 'National Chess Champion',
-        exp_label: 'Experience',
-        exp_title: 'Professional Background',
-        exp1_role: 'Data Analyst',
-        exp1_org: 'Comptroller General of the Republic (CGR)',
-        exp1_bullets: `<li>Identified a fiscal evasion pattern affecting ~60,934 taxpayers (13% of all income tax filers), with ₡7.3 trillion in gross income reported and ₡0 in taxes paid — surfaced by cross-referencing national tax and revenue databases at scale.</li>
-            <li>Conducted a customs corruption audit, engineering Python & SQL pipelines across large, fragmented government datasets and presenting complex findings to non-technical senior leadership.</li>
-            <li>Built end-to-end ETL pipelines in Python and SQL to clean, join, and analyze records from multiple disparate public-sector data sources.</li>`,
-        exp2_role: 'Operations & Data Manager',
-        exp2_org: 'Costa Rican Chess Federation',
-        exp2_date: '2023 – 2025',
-        exp2_bullets: `<li>Automated core operational workflows through scripting and process redesign, cutting weekly administrative workload by 25% (from 4 to 3 days/week).</li>
-            <li>The Federation received recognition from ICODER as the best sports federation in Costa Rica in 2025, reflecting measurable improvements in operational efficiency and transparency.</li>
-            <li>ICODER requested advisory support to replicate the operational improvements across other national sports federations.</li>`,
-        etag1: 'Data Analyst',
-        etag2: 'Fiscal Audit',
-        etag3: 'Government',
-        tag_automation: 'Automation',
-        tag_ops: 'Operations Management',
-        tag_icoder: 'ICODER Recognition 2025',
-        skills_label: 'Skills',
-        skills_title: 'Technical Stack',
-        sk1: 'Languages & Analysis',
-        sk2: 'Big Data & Cloud',
-        sk3: 'Visualization & BI',
-        sk4: 'Machine Learning',
-        sk5: 'Tools',
-        sk6: 'Domain',
-        ml1: 'Price Prediction',
-        ml2: 'Churn Prediction',
-        ml3: 'Sentiment Analysis',
-        ml4: 'Anomaly Detection',
-        d1: 'Fiscal Analysis',
-        d2: 'Auditing',
-        d3: 'Economics',
-        d4: 'Automation',
-        proj_label: 'Projects',
-        proj_title: 'Machine Learning & Analysis',
-        p1_title: 'Price Prediction',
-        p1_desc: 'Regression model for asset/commodity price prediction. Feature engineering, cross-validation, and hyperparameter tuning on large historical datasets.',
-        p2_title: 'Churn Prediction',
-        p2_desc: 'Classification model predicting customer churn. Full pipeline from ingestion through feature engineering to deployment, trained on large customer datasets.',
-        p3_title: 'Sentiment Analysis',
-        p3_desc: 'NLP pipeline for classifying opinions and detecting trends in Spanish-language text at scale.',
-        p4_title: 'Anomaly Detection',
-        p4_desc: 'Outlier detection system on large-scale financial data to flag irregular patterns — directly inspired by real-world fiscal audit work at CGR.',
-        p5_title: 'Financial Analysis',
-        p5_desc: 'Exploratory analysis and modeling of financial data including time series forecasting and projections across multi-year datasets.',
-        p6_title: 'Electronic Receipts System Audit (CGR)',
-        p6_desc: 'Analyzed the efficacy of Costa Rica\'s electronic receipts system. Identified ~60,934 taxpayers (13% of filers) reporting ₡7.3 trillion in income with ₡0 taxes paid — published as an official CGR report.',
-        p7_title: 'Customs Corruption Audit (CGR)',
-        p7_desc: 'Investigated corruption prevention mechanisms in Costa Rica\'s customs service. Built data pipelines to process fragmented government datasets and synthesized findings for senior leadership — published as an official CGR report.',
-        ft_fiscal: 'Fiscal Analysis',
-        ft_audit: 'Audit',
-        view_report: '📄 View Report',
-        github_cta: 'View GitHub Profile',
-        more_label: 'Background & More',
-        more_title: 'Education, Languages & Beyond',
-        edu_label: '🎓 Education',
-        edu_degree: "Bachelor's Degree in Economics",
-        edu_spec: 'Specialization in Data Science',
-        lang_label: '🌐 Languages',
-        lang_es: 'Spanish',
-        lang_native: 'Native',
-        lang_en: 'English',
-        lang_adv: 'Advanced',
-        cert_label: '📜 Certifications',
-        cert1_name: 'Big Data, Machine Learning & AI',
-        cert2_name: 'Business Analytics',
-        cert2_issuer: 'Business Analytics Certification',
-        cert3_name: 'Data Science',
-        cert4_name: 'SQL for Data Analysis',
-        cert_view: 'View',
-        rec_label: '🏆 Recognitions & Achievements',
-        rec1_title: '2× National Chess Champion of Costa Rica',
-        rec1_desc: 'Two-time national champion, combining strategic thinking and competitive discipline — skills that directly shape how I approach complex data problems.',
-        rec2_title: 'Best Sports Federation in Costa Rica — ICODER Recognition 2025',
-        rec2_desc: 'The Costa Rican Chess Federation received this recognition for outstanding operational efficiency and transparency — improvements I drove through automation and data-based management.',
-        vol_label: '🤝 Volunteering',
-        vol_title: 'Charity Work — Elderly Homeless Support',
-        vol_org: 'Community Volunteer, Costa Rica',
-        vol_desc: 'In my free time, I dedicate time and resources to charity work focused on supporting elderly homeless individuals, contributing to improving their quality of life and basic wellbeing.',
-        contact_label: 'Contact',
-        contact_title: 'Have a project or position?',
-        contact_sub: "I'm open to remote and international opportunities. I respond within 24 hours.",
-        contact_send: 'Send Message',
-        ph_name: 'Your name',
-        ph_email: 'Your email',
-        ph_org: 'Company / Organization',
-        ph_subject: 'Subject',
-        ph_msg: 'Tell me about the opportunity or project...',
+        nav_about:'About', nav_experience:'Experience', nav_skills:'Skills', nav_projects:'Projects', nav_contact:'Contact',
+        hero_badge:'📍 Costa Rica · Available for Remote Roles',
+        hero_sub:'I turn complex, large-scale datasets into clear business decisions. Specialized in fiscal analysis, automation, and applied machine learning.',
+        hero_cta1:'View Experience', hero_cta2:'Contact Me',
+        about_label:'About Me', about_title:'Economist with a data-first mindset',
+        about_text:`<p>I'm an economist specialized in data science with 3+ years of professional experience in the public sector and non-profit organizations in Costa Rica.</p><p>At the Comptroller General of the Republic (CGR), I built pipelines to process large-scale national tax records, uncovering fiscal evasion patterns that spanned the entire country. I also led the digital transformation of the Costa Rican Chess Federation.</p><p>I'm open to international and remote opportunities as a Data Scientist or Data Analyst — I thrive on solving complex problems with real data at scale.</p><a href="mailto:edgarzp16@gmail.com" class="btn btn-primary" style="margin-top:1.25rem;">edgarzp16@gmail.com</a>`,
+        stat1:'Years of Experience', stat2:'Records processed across national tax databases', stat3:'Workload reduction through automation', stat4:'National Chess Champion',
+        exp_label:'Experience', exp_title:'Professional Background',
+        exp1_role:'Data Analyst', exp1_org:'Comptroller General of the Republic (CGR)',
+        exp1_bullets:`<li>Identified a fiscal evasion pattern affecting ~60,934 taxpayers (13% of all income tax filers), with ₡7.3 trillion in gross income reported and ₡0 in taxes paid — surfaced by cross-referencing national tax and revenue databases at scale.</li><li>Conducted a customs corruption audit, engineering Python & SQL pipelines across large, fragmented government datasets and presenting complex findings to non-technical senior leadership.</li><li>Participated in the forecasting and approval of Costa Rica's 2025 public income budget, applying statistical methods to project tax collection across multiple revenue streams.</li>`,
+        exp2_role:'Operations & Data Manager', exp2_org:'Costa Rican Chess Federation', exp2_date:'2023 – 2025',
+        exp2_bullets:`<li>Automated core operational workflows through scripting and process redesign, cutting weekly administrative workload by 25% (from 4 to 3 days/week).</li><li>Built an automated budget cleaning pipeline that eliminated manual errors and reduced processing time significantly.</li><li>The Federation received recognition from ICODER as the best sports federation in Costa Rica in 2025, reflecting measurable improvements in efficiency and transparency.</li>`,
+        etag1:'Data Analyst', etag2:'Fiscal Audit', etag3:'Government',
+        tag_automation:'Automation', tag_ops:'Operations Management', tag_icoder:'ICODER Recognition 2025',
+        skills_label:'Skills', skills_title:'Technical Stack',
+        sk1:'Languages & Analysis', sk2:'Big Data & Cloud', sk3:'Visualization & BI', sk4:'Machine Learning', sk5:'Tools', sk6:'Domain',
+        ml1:'Price Prediction', ml2:'Churn Prediction', ml3:'Sentiment Analysis', ml4:'Anomaly Detection',
+        d1:'Fiscal Analysis', d2:'Auditing', d3:'Economics', d4:'Automation',
+        proj_label:'Projects', proj_title:'Selected Work',
+        sec_cgr:'CGR Projects', sec_cgr_sub:'Contraloría General de la República',
+        sec_fca:'FCA Projects', sec_fca_sub:'Federación Costarricense de Ajedrez',
+        sec_personal:'Personal Projects', sec_personal_sub:'Machine Learning & Data Analysis',
+        p_cgr1_title:'Electronic Receipts System Audit',
+        p_cgr1_desc:"Analyzed the efficacy of Costa Rica's electronic receipts system. Identified ~60,934 taxpayers (13% of filers) reporting ₡7.3 trillion in income with ₡0 taxes paid — published as an official CGR report.",
+        p_cgr2_title:'Customs Corruption Audit',
+        p_cgr2_desc:"Investigated corruption prevention mechanisms in Costa Rica's customs service. Built data pipelines to process fragmented government datasets and synthesized findings for senior leadership — published as an official CGR report.",
+        p_cgr3_title:'2025 Public Income Budget — Forecasting & Approval',
+        p_cgr3_desc:"Participated in the forecasting and approval of Costa Rica's 2025 public income budget, applying statistical methods to project tax collection across multiple revenue streams (VAT, income tax, customs duties, and others).",
+        p_fca1_title:'Operational Budget Cleaning Automation',
+        p_fca1_desc:"Built an automated pipeline to clean, validate, and structure the Federation's operational budget data — eliminating manual errors, standardizing formats, and reducing processing time significantly.",
+        p1_title:'Price Prediction', p1_desc:'Regression model for asset/commodity price prediction. Feature engineering, cross-validation, and hyperparameter tuning on large historical datasets.',
+        p2_title:'Churn Prediction', p2_desc:'Classification model predicting customer churn. Full pipeline from ingestion through feature engineering to deployment, trained on large customer datasets.',
+        p3_title:'Sentiment Analysis', p3_desc:'NLP pipeline for classifying opinions and detecting trends in Spanish-language text at scale.',
+        p4_title:'Anomaly Detection', p4_desc:'Outlier detection system on large-scale financial data to flag irregular patterns — directly inspired by real-world fiscal audit work at CGR.',
+        p5_title:'Financial Analysis', p5_desc:'Exploratory analysis and modeling of financial data including time series forecasting and projections across multi-year datasets.',
+        ft_fiscal:'Fiscal Analysis', ft_fiscal2:'Fiscal Policy', ft_audit:'Audit', ft_stats:'Statistics', ft_automation:'Automation', ft_cleaning:'Data Cleaning',
+        view_report:'📄 View Report', github_cta:'View GitHub Profile',
+        more_label:'Background & More', more_title:'Education, Languages & Beyond',
+        edu_label:'🎓 Education', edu_degree:"Bachelor's Degree in Economics", edu_spec:'Specialization in Data Science',
+        lang_label:'🌐 Languages', lang_es:'Spanish', lang_native:'Native', lang_en:'English', lang_adv:'Advanced',
+        cert_label:'📜 Certifications',
+        cert1_name:'Big Data, Machine Learning & AI', cert2_name:'Business Analytics', cert2_issuer:'Business Analytics Certification',
+        cert3_name:'Data Science', cert4_name:'SQL for Data Analysis', cert_view:'View',
+        rec_label:'🏆 Recognitions & Achievements',
+        rec1_title:'2× National Chess Champion of Costa Rica',
+        rec1_desc:'Two-time national champion, combining strategic thinking and competitive discipline — skills that directly shape how I approach complex data problems.',
+        rec2_title:'Best Sports Federation in Costa Rica — ICODER Recognition 2025',
+        rec2_desc:'The Costa Rican Chess Federation received this recognition for outstanding operational efficiency and transparency — improvements I drove through automation and data-based management.',
+        vol_label:'🤝 Volunteering', vol_title:'Charity Work — Elderly Homeless Support', vol_org:'Community Volunteer, Costa Rica',
+        vol_desc:'In my free time, I dedicate time and resources to charity work focused on supporting elderly homeless individuals, contributing to improving their quality of life and basic wellbeing.',
+        contact_label:'Contact', contact_title:'Have a project or position?',
+        contact_sub:"I'm open to remote and international opportunities. I respond within 24 hours.",
+        contact_send:'Send Message',
+        ph_name:'Your name', ph_email:'Your email', ph_org:'Company / Organization', ph_subject:'Subject', ph_msg:'Tell me about the opportunity or project...',
       },
       es: {
-        nav_about: 'Sobre mí',
-        nav_experience: 'Experiencia',
-        nav_skills: 'Habilidades',
-        nav_projects: 'Proyectos',
-        nav_contact: 'Contacto',
-        hero_badge: '📍 Costa Rica · Disponible para roles remotos',
-        hero_sub: 'Transformo datasets a gran escala en decisiones de negocio claras. Especializado en análisis fiscal, automatización y machine learning aplicado.',
-        hero_cta1: 'Ver experiencia',
-        hero_cta2: 'Contactarme',
-        about_label: 'Sobre mí',
-        about_title: 'Economista con mentalidad de datos',
-        about_text: `<p>Soy economista especializado en ciencia de datos con más de 3 años de experiencia profesional en el sector público y organizaciones sin fines de lucro en Costa Rica.</p>
-          <p>En la Contraloría General de la República (CGR), construí pipelines para procesar registros fiscales nacionales a gran escala, descubriendo patrones de evasión que abarcaron todo el país. También lideré la transformación digital de la Federación Costarricense de Ajedrez.</p>
-          <p>Estoy abierto a oportunidades internacionales o remotas como Data Scientist o Data Analyst — me destaco resolviendo problemas complejos con datos reales.</p>
-          <a href="mailto:edgarzp16@gmail.com" class="btn btn-primary" style="margin-top:1.25rem;">edgarzp16@gmail.com</a>`,
-        stat1: 'Años de experiencia',
-        stat2: 'Registros procesados en bases de datos fiscales nacionales',
-        stat3: 'Reducción de carga operativa mediante automatización',
-        stat4: 'Campeón Nacional de Ajedrez',
-        exp_label: 'Experiencia',
-        exp_title: 'Trayectoria profesional',
-        exp1_role: 'Analista de Datos',
-        exp1_org: 'Contraloría General de la República (CGR)',
-        exp1_bullets: `<li>Identifiqué un patrón de evasión fiscal que afectaba a ~60.934 contribuyentes (13% de los declarantes de renta), con ₡7,3 billones en ingresos brutos reportados y ₡0 en impuestos pagados — descubierto al cruzar bases de datos fiscales nacionales a gran escala.</li>
-            <li>Conduje una auditoría de corrupción aduanera, construyendo pipelines en Python y SQL sobre datasets grandes y fragmentados del gobierno, y presentando hallazgos complejos a liderazgo no técnico.</li>
-            <li>Desarrollé pipelines ETL en Python y SQL para limpiar, unir y analizar registros de múltiples fuentes de datos del sector público.</li>`,
-        exp2_role: 'Administrador y Gestor de Datos',
-        exp2_org: 'Federación Costarricense de Ajedrez',
-        exp2_date: '2023 – 2025',
-        exp2_bullets: `<li>Automaticé procesos operativos clave mediante scripting y rediseño de flujos, reduciendo la carga de trabajo semanal en un 25% (de 4 a 3 días por semana).</li>
-            <li>La Federación recibió reconocimiento de ICODER como la mejor federación deportiva de Costa Rica en 2025, reflejo de mejoras medibles en eficiencia operativa y transparencia.</li>
-            <li>ICODER solicitó mi asesoría para replicar las mejoras operativas en otras federaciones deportivas nacionales.</li>`,
-        etag1: 'Analista de Datos',
-        etag2: 'Auditoría Fiscal',
-        etag3: 'Gobierno',
-        tag_automation: 'Automatización',
-        tag_ops: 'Gestión Operativa',
-        tag_icoder: 'Reconocimiento ICODER 2025',
-        skills_label: 'Habilidades',
-        skills_title: 'Stack técnico',
-        sk1: 'Lenguajes & Análisis',
-        sk2: 'Big Data & Cloud',
-        sk3: 'Visualización & BI',
-        sk4: 'Machine Learning',
-        sk5: 'Herramientas',
-        sk6: 'Dominio',
-        ml1: 'Predicción de precios',
-        ml2: 'Predicción de churn',
-        ml3: 'Análisis de sentimientos',
-        ml4: 'Detección de anomalías',
-        d1: 'Análisis fiscal',
-        d2: 'Auditoría',
-        d3: 'Economía',
-        d4: 'Automatización',
-        proj_label: 'Proyectos',
-        proj_title: 'Machine Learning & Análisis',
-        p1_title: 'Predicción de Precios',
-        p1_desc: 'Modelo de regresión para predicción de precios de activos/bienes. Feature engineering, validación cruzada y ajuste de hiperparámetros sobre grandes datasets históricos.',
-        p2_title: 'Predicción de Churn',
-        p2_desc: 'Modelo de clasificación para predecir abandono de clientes. Pipeline completo desde ingesta hasta despliegue, entrenado sobre grandes volúmenes de datos.',
-        p3_title: 'Análisis de Sentimientos',
-        p3_desc: 'Pipeline de NLP para clasificar opiniones y detectar tendencias en texto en español a gran escala.',
-        p4_title: 'Detección de Anomalías',
-        p4_desc: 'Sistema de detección de valores atípicos en datos financieros a gran escala — inspirado directamente en el trabajo de auditoría fiscal en la CGR.',
-        p5_title: 'Análisis Financiero',
-        p5_desc: 'Análisis exploratorio y modelado de datos financieros, incluyendo pronóstico de series de tiempo y proyecciones sobre datasets plurianuales.',
-        p6_title: 'Auditoría Sistema de Comprobantes Electrónicos (CGR)',
-        p6_desc: 'Analicé la eficacia del sistema de comprobantes electrónicos de Costa Rica. Identifiqué ~60.934 contribuyentes (13% de los declarantes) que reportaron ₡7,3 billones en ingresos con ₡0 en impuestos pagados — publicado como informe oficial de la CGR.',
-        p7_title: 'Auditoría de Corrupción Aduanera (CGR)',
-        p7_desc: 'Investigué los mecanismos de prevención de corrupción en el servicio de aduanas de Costa Rica. Construí pipelines para procesar datasets fragmentados del gobierno y sinteticé hallazgos para liderazgo superior — publicado como informe oficial de la CGR.',
-        ft_fiscal: 'Análisis Fiscal',
-        ft_audit: 'Auditoría',
-        view_report: '📄 Ver Informe',
-        github_cta: 'Ver perfil de GitHub',
-        more_label: 'Formación & Más',
-        more_title: 'Educación, idiomas y más',
-        edu_label: '🎓 Educación',
-        edu_degree: 'Licenciatura en Economía',
-        edu_spec: 'Especialización en Ciencia de Datos',
-        lang_label: '🌐 Idiomas',
-        lang_es: 'Español',
-        lang_native: 'Nativo',
-        lang_en: 'Inglés',
-        lang_adv: 'Avanzado',
-        cert_label: '📜 Certificaciones',
-        cert1_name: 'Big Data, Machine Learning e Inteligencia Artificial',
-        cert2_name: 'Business Analytics',
-        cert2_issuer: 'Certificación en Business Analytics',
-        cert3_name: 'Ciencia de Datos',
-        cert4_name: 'SQL para Análisis de Datos',
-        cert_view: 'Ver',
-        rec_label: '🏆 Reconocimientos y Logros',
-        rec1_title: '2× Campeón Nacional de Ajedrez de Costa Rica',
-        rec1_desc: 'Dos veces campeón nacional, combinando pensamiento estratégico y disciplina competitiva — habilidades que aplico directamente en mi trabajo con datos.',
-        rec2_title: 'Mejor Federación Deportiva de Costa Rica — Reconocimiento ICODER 2025',
-        rec2_desc: 'La Federación Costarricense de Ajedrez recibió este reconocimiento por eficiencia operativa y transparencia sobresalientes — mejoras que impulsé mediante automatización y gestión basada en datos.',
-        vol_label: '🤝 Voluntariado',
-        vol_title: 'Labor Social — Apoyo a adultos mayores en situación de calle',
-        vol_org: 'Voluntario Comunitario, Costa Rica',
-        vol_desc: 'En mi tiempo libre dedico tiempo y recursos a labor social enfocada en apoyar a adultos mayores en situación de calle, contribuyendo a mejorar su calidad de vida y bienestar básico.',
-        contact_label: 'Contacto',
-        contact_title: '¿Tienes un proyecto o posición?',
-        contact_sub: 'Estoy abierto a oportunidades remotas e internacionales. Respondo en menos de 24 horas.',
-        contact_send: 'Enviar mensaje',
-        ph_name: 'Tu nombre',
-        ph_email: 'Tu correo',
-        ph_org: 'Empresa / Organización',
-        ph_subject: 'Asunto',
-        ph_msg: 'Cuéntame sobre la oportunidad o proyecto...',
+        nav_about:'Sobre mí', nav_experience:'Experiencia', nav_skills:'Habilidades', nav_projects:'Proyectos', nav_contact:'Contacto',
+        hero_badge:'📍 Costa Rica · Disponible para roles remotos',
+        hero_sub:'Transformo datasets a gran escala en decisiones de negocio claras. Especializado en análisis fiscal, automatización y machine learning aplicado.',
+        hero_cta1:'Ver experiencia', hero_cta2:'Contactarme',
+        about_label:'Sobre mí', about_title:'Economista con mentalidad de datos',
+        about_text:`<p>Soy economista especializado en ciencia de datos con más de 3 años de experiencia profesional en el sector público y organizaciones sin fines de lucro en Costa Rica.</p><p>En la Contraloría General de la República (CGR), construí pipelines para procesar registros fiscales nacionales a gran escala, descubriendo patrones de evasión que abarcaron todo el país. También lideré la transformación digital de la Federación Costarricense de Ajedrez.</p><p>Estoy abierto a oportunidades internacionales o remotas como Data Scientist o Data Analyst — me destaco resolviendo problemas complejos con datos reales.</p><a href="mailto:edgarzp16@gmail.com" class="btn btn-primary" style="margin-top:1.25rem;">edgarzp16@gmail.com</a>`,
+        stat1:'Años de experiencia', stat2:'Registros procesados en bases de datos fiscales nacionales', stat3:'Reducción de carga operativa mediante automatización', stat4:'Campeón Nacional de Ajedrez',
+        exp_label:'Experiencia', exp_title:'Trayectoria profesional',
+        exp1_role:'Analista de Datos', exp1_org:'Contraloría General de la República (CGR)',
+        exp1_bullets:`<li>Identifiqué un patrón de evasión fiscal que afectaba a ~60.934 contribuyentes (13% de los declarantes), con ₡7,3 billones en ingresos y ₡0 en impuestos pagados — descubierto al cruzar bases de datos fiscales nacionales a gran escala.</li><li>Conduje una auditoría de corrupción aduanera, construyendo pipelines en Python y SQL sobre datasets fragmentados del gobierno y presentando hallazgos complejos a liderazgo no técnico.</li><li>Participé en la proyección y aprobación del presupuesto de ingresos públicos de Costa Rica 2025, aplicando métodos estadísticos para proyectar la recaudación en múltiples fuentes tributarias.</li>`,
+        exp2_role:'Administrador y Gestor de Datos', exp2_org:'Federación Costarricense de Ajedrez', exp2_date:'2023 – 2025',
+        exp2_bullets:`<li>Automaticé procesos operativos clave mediante scripting y rediseño de flujos, reduciendo la carga de trabajo semanal en un 25% (de 4 a 3 días por semana).</li><li>Construí un pipeline automatizado de limpieza presupuestaria que eliminó errores manuales y redujo el tiempo de procesamiento significativamente.</li><li>La Federación recibió reconocimiento de ICODER como la mejor federación deportiva de Costa Rica en 2025, reflejo de mejoras medibles en eficiencia y transparencia.</li>`,
+        etag1:'Analista de Datos', etag2:'Auditoría Fiscal', etag3:'Gobierno',
+        tag_automation:'Automatización', tag_ops:'Gestión Operativa', tag_icoder:'Reconocimiento ICODER 2025',
+        skills_label:'Habilidades', skills_title:'Stack técnico',
+        sk1:'Lenguajes & Análisis', sk2:'Big Data & Cloud', sk3:'Visualización & BI', sk4:'Machine Learning', sk5:'Herramientas', sk6:'Dominio',
+        ml1:'Predicción de precios', ml2:'Predicción de churn', ml3:'Análisis de sentimientos', ml4:'Detección de anomalías',
+        d1:'Análisis fiscal', d2:'Auditoría', d3:'Economía', d4:'Automatización',
+        proj_label:'Proyectos', proj_title:'Trabajo destacado',
+        sec_cgr:'Proyectos CGR', sec_cgr_sub:'Contraloría General de la República',
+        sec_fca:'Proyectos FCA', sec_fca_sub:'Federación Costarricense de Ajedrez',
+        sec_personal:'Proyectos Personales', sec_personal_sub:'Machine Learning & Análisis de Datos',
+        p_cgr1_title:'Auditoría Sistema de Comprobantes Electrónicos',
+        p_cgr1_desc:'Analicé la eficacia del sistema de comprobantes electrónicos de Costa Rica. Identifiqué ~60.934 contribuyentes (13% de los declarantes) que reportaron ₡7,3 billones con ₡0 en impuestos — publicado como informe oficial de la CGR.',
+        p_cgr2_title:'Auditoría de Corrupción Aduanera',
+        p_cgr2_desc:'Investigué los mecanismos de prevención de corrupción en el servicio de aduanas de Costa Rica. Construí pipelines para procesar datasets fragmentados del gobierno y sinteticé hallazgos para liderazgo superior — publicado como informe oficial.',
+        p_cgr3_title:'Presupuesto de Ingresos Públicos 2025 — Proyección y Aprobación',
+        p_cgr3_desc:'Participé en la proyección y aprobación del presupuesto de ingresos públicos de Costa Rica 2025, aplicando métodos estadísticos para estimar la recaudación en múltiples fuentes tributarias (IVA, renta, aduanas y otras).',
+        p_fca1_title:'Automatización de Limpieza Presupuestaria Operativa',
+        p_fca1_desc:"Construí un pipeline automatizado para limpiar, validar y estructurar los datos del presupuesto operativo de la Federación — eliminando errores manuales, estandarizando formatos y reduciendo el tiempo de procesamiento significativamente.",
+        p1_title:'Predicción de Precios', p1_desc:'Modelo de regresión para predicción de precios de activos/bienes. Feature engineering, validación cruzada y ajuste de hiperparámetros sobre grandes datasets históricos.',
+        p2_title:'Predicción de Churn', p2_desc:'Modelo de clasificación para predecir abandono de clientes. Pipeline completo desde ingesta hasta despliegue, entrenado sobre grandes volúmenes de datos.',
+        p3_title:'Análisis de Sentimientos', p3_desc:'Pipeline de NLP para clasificar opiniones y detectar tendencias en texto en español a gran escala.',
+        p4_title:'Detección de Anomalías', p4_desc:'Sistema de detección de valores atípicos en datos financieros a gran escala — inspirado en el trabajo real de auditoría fiscal en la CGR.',
+        p5_title:'Análisis Financiero', p5_desc:'Análisis exploratorio y modelado de datos financieros, incluyendo pronóstico de series de tiempo y proyecciones sobre datasets plurianuales.',
+        ft_fiscal:'Análisis Fiscal', ft_fiscal2:'Política Fiscal', ft_audit:'Auditoría', ft_stats:'Estadística', ft_automation:'Automatización', ft_cleaning:'Limpieza de Datos',
+        view_report:'📄 Ver Informe', github_cta:'Ver perfil de GitHub',
+        more_label:'Formación & Más', more_title:'Educación, idiomas y más',
+        edu_label:'🎓 Educación', edu_degree:'Licenciatura en Economía', edu_spec:'Especialización en Ciencia de Datos',
+        lang_label:'🌐 Idiomas', lang_es:'Español', lang_native:'Nativo', lang_en:'Inglés', lang_adv:'Avanzado',
+        cert_label:'📜 Certificaciones',
+        cert1_name:'Big Data, Machine Learning e Inteligencia Artificial', cert2_name:'Business Analytics', cert2_issuer:'Certificación en Business Analytics',
+        cert3_name:'Ciencia de Datos', cert4_name:'SQL para Análisis de Datos', cert_view:'Ver',
+        rec_label:'🏆 Reconocimientos y Logros',
+        rec1_title:'2× Campeón Nacional de Ajedrez de Costa Rica',
+        rec1_desc:'Dos veces campeón nacional, combinando pensamiento estratégico y disciplina competitiva — habilidades que aplico directamente en mi trabajo con datos.',
+        rec2_title:'Mejor Federación Deportiva de Costa Rica — Reconocimiento ICODER 2025',
+        rec2_desc:'La Federación Costarricense de Ajedrez recibió este reconocimiento por eficiencia operativa y transparencia sobresalientes — mejoras impulsadas mediante automatización y gestión basada en datos.',
+        vol_label:'🤝 Voluntariado', vol_title:'Labor Social — Apoyo a adultos mayores en situación de calle', vol_org:'Voluntario Comunitario, Costa Rica',
+        vol_desc:'En mi tiempo libre dedico tiempo y recursos a labor social enfocada en apoyar a adultos mayores en situación de calle, contribuyendo a mejorar su calidad de vida y bienestar básico.',
+        contact_label:'Contacto', contact_title:'¿Tienes un proyecto o posición?',
+        contact_sub:'Estoy abierto a oportunidades remotas e internacionales. Respondo en menos de 24 horas.',
+        contact_send:'Enviar mensaje',
+        ph_name:'Tu nombre', ph_email:'Tu correo', ph_org:'Empresa / Organización', ph_subject:'Asunto', ph_msg:'Cuéntame sobre la oportunidad o proyecto...',
       }
     };
 
     function setLang(newLang) {
       lang = newLang;
       const t = translations[lang];
-
-      // Simple text elements
       document.querySelectorAll('[data-i18n]').forEach(el => {
         const key = el.getAttribute('data-i18n');
         if (t[key] !== undefined) el.textContent = t[key];
       });
-
-      // HTML blocks
-      const aboutBlock = document.getElementById('about-text-block');
-      if (aboutBlock) aboutBlock.innerHTML = t['about_text'];
-      const exp1 = document.getElementById('exp1-bullets');
-      if (exp1) exp1.innerHTML = t['exp1_bullets'];
-      const exp2 = document.getElementById('exp2-bullets');
-      if (exp2) exp2.innerHTML = t['exp2_bullets'];
-
-      // Placeholders
+      const ab = document.getElementById('about-text-block');
+      if (ab) ab.innerHTML = t['about_text'];
+      const e1 = document.getElementById('exp1-bullets');
+      if (e1) e1.innerHTML = t['exp1_bullets'];
+      const e2 = document.getElementById('exp2-bullets');
+      if (e2) e2.innerHTML = t['exp2_bullets'];
       document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
         const key = el.getAttribute('data-i18n-placeholder');
         if (t[key] !== undefined) el.setAttribute('placeholder', t[key]);
       });
-
       document.documentElement.lang = lang;
       document.getElementById('langBtn').textContent = lang === 'en' ? 'ES' : 'EN';
     }
 
-    function toggleLang() {
-      setLang(lang === 'en' ? 'es' : 'en');
-    }
-
+    function toggleLang() { setLang(lang === 'en' ? 'es' : 'en'); }
     setLang('en');
   </script>
 </body>
